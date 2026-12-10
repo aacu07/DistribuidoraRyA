@@ -1,6 +1,6 @@
 package com.miprimerproyecto.distribuidorarya.model;
 
-public class Alcohol {
+public abstract class Alcohol implements EnviadoFrecuentemente{
     private int id;
     private String marca;
     private String nombre;
@@ -64,5 +64,6 @@ public class Alcohol {
             throw new IllegalArgumentException("El porcentaje de alcohol no puede ser bajo a cero.");
         this.porcentaje_alcohol = porcentaje_alcohol;
     }
-
+    public abstract String getTipo();
+    public abstract double calcularcosto();
 }
